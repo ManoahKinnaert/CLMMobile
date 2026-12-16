@@ -6,7 +6,7 @@ python3 -m pip install --upgrade pip
 python3 -m pip install git+https://github.com/ManoahKinnaert/CLMMobile.git
 # create .profile file 
 touch ~/.profile
-echo "export ENV='$HOME/.ahsrc'" > .profile
+echo "export ENV='$HOME/.ashrc'" > .profile
 # write timer command to .ashrc
 echo "alias timer='python3 -m CLMMobile'" > ~/.ashrc
 # write an update command to .ashrc
