@@ -1,4 +1,4 @@
-var socket = io("/webclock")
+var socket = io("/webclock", { transports: ["websocket"] })
 let clock = document.getElementById("clock")
 let talkLbl = document.getElementById("talk-lbl")
 // socket events
@@ -12,7 +12,7 @@ socket.on("webclockdata", (data) => {
     const totalSeconds = isOvertime ? data.over_time : data.remaining
     const mins = Math.floor(totalSeconds / 60)
     const secs = totalSeconds - mins * 60
-    
+
     clock.innerText = `${mins}:${String(secs).padStart(2, "0")}`
 
     if (isOvertime) clock.style.color = "red"
