@@ -69,9 +69,9 @@ class TimerBp:
         self._socketio.emit("connect_event", {
             "timer_started": self._timer.running,
             "current": self._timer.schedule[self._timer.current],
-            "circuit_overseer": self._timer.circuit_overseer
+            "circuit_overseer": self._timer.circuit_overseer,
+            "schedule": self._timer.schedule
         }, namespace=self.NAMESPACE)
-        self.emit_schedule()
 
     def emit_schedule(self):
         self._socketio.emit("schedule", {

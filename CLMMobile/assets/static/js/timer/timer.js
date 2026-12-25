@@ -48,6 +48,8 @@ socket.on("connect_event", (data) => {
     timeLbl.style.color = "black"
     
     circuitOverseerMode = data.circuit_overseer
+    setupDropDown(data.schedule)
+    selectCurrent(data.current)
     updateModeBtnText()
 })
 socket.on("schedule", (data) => {
