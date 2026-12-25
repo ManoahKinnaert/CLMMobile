@@ -25,6 +25,7 @@ server.secret_key = get_secret_key()
 
 socketio = SocketIO(
     server,
+    always_connect=True,
     async_mode="threading",
     cors_allowed_origins="*"
 )
