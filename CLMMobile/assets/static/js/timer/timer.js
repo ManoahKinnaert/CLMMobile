@@ -1,4 +1,4 @@
-const socket = io("/timer")
+const socket = io("/timer", { transports: ["websocket"] })
 // buttons
 const startStopBtn = document.getElementById("start-stop-btn")
 const modeBtn = document.getElementById("mode-btn")
